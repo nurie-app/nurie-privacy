@@ -18,7 +18,7 @@ The app **does not collect any information about you**.
 - The app has no servers of its own. It connects to the internet only through Apple's App Store, to show the price of the in-app purchase, make the purchase, and check it.
 - There are no ads, analytics, tracking, or crash reporting.
 - There is no account or sign-in. The app never asks for a name, age, or email address.
-- From version 1.1.0, there is one in-app purchase (a one-time purchase) that unlocks every picture. Apple handles the payment; the developer never receives your name or payment details.
+- From version 1.0.2, there is one in-app purchase (a one-time purchase) that unlocks every picture. Apple handles the payment; the developer never receives your name or payment details.
 
 ## 2. Information stored on your device
 - **Artworks**: the pictures you color or draw in "Free drawing", and the date they were drawn, are saved on your device so you can see them in the album and keep coloring later.
