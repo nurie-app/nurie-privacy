@@ -5,7 +5,7 @@ lang: en
 
 # Privacy Policy (nurie - Coloring for Kids)
 
-Last updated: 2026-11-16
+Last updated: 2026-12-07
 
 [日本語](../)
 
@@ -13,12 +13,12 @@ Last updated: 2026-11-16
 This policy explains the information the app handles.
 
 ## 1. Our approach: we collect nothing
-The app **does not collect any information about you and does not send anything off your device**.
+The app **does not collect any information about you**.
 
-- The app has no servers of its own and does not connect to the internet.
+- The app has no servers of its own. It connects to the internet only through Apple's App Store, to show the price of the in-app purchase, make the purchase, and check it.
 - There are no ads, analytics, tracking, or crash reporting.
 - There is no account or sign-in. The app never asks for a name, age, or email address.
-- There are no in-app purchases.
+- From version 1.1.0, there is one in-app purchase (a one-time purchase) that unlocks every picture. Apple handles the payment; the developer never receives your name or payment details.
 
 ## 2. Information stored on your device
 - **Artworks**: the pictures you color or draw in "Free drawing", and the date they were drawn, are saved on your device so you can see them in the album and keep coloring later.
@@ -31,7 +31,7 @@ This information never leaves your device. Deleting the app deletes all of it.
 You can turn permissions off at any time in the Settings app.
 
 ## 4. Parental check
-Before anything that goes outside the app (such as saving to Photos) and before erasing artworks from the album, the app asks a parent to answer a math question.
+Before anything that goes outside the app (such as saving to Photos or making a purchase) and before erasing artworks from the album, the app asks a parent to answer a math question.
 
 ## 5. Sharing with third parties
 Because the app collects no information, there is nothing to share with third parties.
